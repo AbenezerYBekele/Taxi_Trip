@@ -1,0 +1,21 @@
+bundle:
+  name: taxi_trip
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog catalog
+    default: taxi23catalog
+  schema:
+    description: Schema that holds the volume and all tables
+    default: texi_schema
+  source_path:
+    description: Folder with taxi_trip_data_raw.csv and taxi_zone_lookup.csv
+    default: /Volumes/taxi23catalog/texi_schema/taxi2volume
+
+targets:
+  dev:
+    mode: development
+    default: true
